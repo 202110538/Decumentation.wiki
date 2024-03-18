@@ -15,4 +15,5 @@
 ![](https://github.com/202110538/Decumentation/blob/main/Inked7.jpg)
 8.Upload your file to edugate
 ![](https://github.com/202110538/Decumentation/blob/main/Inked8.jpg)
-9.
+9.upload the file from folders
+![](https://github.com/202110538/Decumentation/blob/main/Inked10.jpg)
