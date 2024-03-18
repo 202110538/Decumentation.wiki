@@ -1,2 +1,4 @@
 # How to submit file in edugate
 1.login into edugate
+![](https://github.com/202110538/Decumentation/blob/main/Inked1.jpg)
+2.the dashboard page apears
