@@ -5,4 +5,4 @@
 ![](https://github.com/202110538/Decumentation/blob/main/9.PNG)
 3.scroll down
 ![](https://github.com/202110538/Decumentation/blob/main/Inked2.jpg)
-4.
+4.click on exercise_3
