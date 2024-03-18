@@ -3,7 +3,7 @@
 ![](https://github.com/202110538/Decumentation/blob/main/Inked1.jpg)
 2.the dashboard page apears
 ![](https://github.com/202110538/Decumentation/blob/main/9.PNG)
-3.scroll down
+3.scroll down, to find  you course 
 ![](https://github.com/202110538/Decumentation/blob/main/Inked2.jpg)
 4.click on lab_exercise_3
 ![](https://github.com/202110538/Decumentation/blob/main/Inked3.jpg)
