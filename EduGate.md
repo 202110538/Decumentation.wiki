@@ -13,5 +13,6 @@
 ![](https://github.com/202110538/Decumentation/blob/main/Inked5.jpg)
 7.choose the file to submit
 ![](https://github.com/202110538/Decumentation/blob/main/Inked7.jpg)
-8.
-
+8.Upload your file to edugate
+![](https://github.com/202110538/Decumentation/blob/main/Inked8.jpg)
+9.
