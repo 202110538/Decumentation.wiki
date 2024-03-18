@@ -9,4 +9,7 @@
 ![](https://github.com/202110538/Decumentation/blob/main/Inked3.jpg)
 5.press on Add Submission 
 ![](https://github.com/202110538/Decumentation/blob/main/Inked4.jpg)
+6.press on icon file to add files 
+![](https://github.com/202110538/Decumentation/blob/main/Inked5.jpg)
+7.
 
