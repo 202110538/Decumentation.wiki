@@ -7,4 +7,6 @@
 ![](https://github.com/202110538/Decumentation/blob/main/Inked2.jpg)
 4.click on lab_exercise_3
 ![](https://github.com/202110538/Decumentation/blob/main/Inked3.jpg)
+5.press on Add Submission 
+![](https://github.com/202110538/Decumentation/blob/main/Inked4.jpg)
 
