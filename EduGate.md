@@ -1,1 +1,2 @@
-1.signIn or signUp to edugate
+# How to submit file in edugate
+1.login into edugate
