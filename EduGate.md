@@ -11,5 +11,7 @@
 ![](https://github.com/202110538/Decumentation/blob/main/Inked4.jpg)
 6.press on icon file to add files 
 ![](https://github.com/202110538/Decumentation/blob/main/Inked5.jpg)
-7.
+7.choose the file to submit
+![](https://github.com/202110538/Decumentation/blob/main/Inked7.jpg)
+8.
 
